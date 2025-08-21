@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .sty {
+        border: 2px solid;
+        border-color: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Comments:</h1>
+    <div id="comment-section">
+      <p class="sty">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Fugiat,
+        necessitatibus!
+      </p>
+      <p class="sty">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, dolores?
+      </p>
+    </div>
+    <textarea name="" id="text-area" cols="40" rows="5"></textarea><br>
+    <button id="comment-button">Post Comment</button>
+
+    <script>
+        document.getElementById('comment-button').addEventListener('click',function(){
+         const textarea=document.getElementById('text-area');
+         const textvalues=textarea.value;
+         
+         const commentcontainer=document.getElementById('comment-section')
+         const commentv=document.createElement('p');
+         commentv.innerText=textvalues
+         commentv.classList.add('sty')
+         commentcontainer.appendChild(commentv);
+         textarea.value=''
+        })
+    </script>
+  </body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="bd">Bangladesh</h1>
+     <input id="name" type="text" placeholder="Country Name">
+    <button id="chg">Change Country</button>
+
+    <script>
+        document.getElementById('chg').addEventListener('click',
+            function (){
+               const Countryname=document.getElementById('name');
+               const name=Countryname.value;
+               document.getElementById('bd').innerText=name;
+            }
+        )
+    </script>
+     
+    
+</body>
+</html>
